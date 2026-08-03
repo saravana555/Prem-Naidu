@@ -1,0 +1,16 @@
+:root {
+  --color-bg: #0D0D0D;
+  --color-bg-elevated: #121212;
+  --color-text-primary: #E8E2D6;
+  --color-text-secondary: #A0A0A0;
+  --color-accent: #FFB400;
+  --color-accent-hover: #E6A200;
+  --color-border: rgba(232, 226, 214, 0.15);
+  --color-bracket: #0D0D0D;
+  --header-height: 72px;
+  --section-padding-y: 80px;
+  --container-max: 1200px;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --transition: 250ms ease;
+}
